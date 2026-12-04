@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+artifacts/
+
+# Test output
+TestResults/
+*.trx
+
+# NuGet and tooling caches
+packages/
+*.nuget.g.props
+*.nuget.g.targets
+
+# OS/editor files
+.DS_Store
+Thumbs.db
