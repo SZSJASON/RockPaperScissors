@@ -119,7 +119,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(480, 400);
-            this.BackColor = System.Drawing.Color.FromArgb(230, 242, 255);
+            this.BackColor = System.Drawing.Color.FromArgb(232, 246, 239);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.btnScissors);
             this.Controls.Add(this.btnRock);
